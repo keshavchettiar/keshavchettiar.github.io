@@ -144,6 +144,9 @@
   .list li:first-child { border-top: 0; padding-top: 0; }
   .list small { display: block; color: var(--muted); font-size: 15px; }
   .list .yr { color: var(--muted); font-size: 15px; white-space: nowrap; }
+  .list .cert { display: block; margin-top: 10px; max-width: 320px; }
+  .list .cert img { display: block; width: 100%; height: auto; border-radius: 10px; border: 1px solid var(--line); box-shadow: var(--shadow); transition: transform .3s cubic-bezier(.34, 1.56, .64, 1); }
+  .list .cert:hover img { transform: translateY(-2px); }
 
   footer { max-width: 880px; margin: 0 auto; padding: 36px 22px 48px; color: var(--muted); font-size: 14px; border-top: 1px solid var(--line); }
 
@@ -263,6 +266,7 @@
       <li><div>Temasek Polytechnic<small>Diploma in Information Technology</small></div><span class="yr">2025 to 2028</span></li>
       <li><div>Changkat Changi Secondary School<small>GCE O-Level</small></div></li>
       <li><div>NETS QR Payment Integration<small>Certificate of Achievement from Temasek Poly and NETS</small></div><span class="yr">2026</span></li>
+      <li><div>Singapore Linguistics League<small>Certificate of Participation, in partnership with NIE</small><a class="cert" href="sll-certificate.jpg" target="_blank" rel="noopener"><img src="sll-certificate.jpg" alt="Singapore Linguistics League 2026 participation certificate" loading="lazy"></a></div><span class="yr">2026</span></li>
       <li><div>KNIME Certification L1<small>KNIME</small></div><span class="yr">2025</span></li>
       <li><div>Edusave Good Progress Award<small>Plus a Good Progress Award in 2024</small></div><span class="yr">2023</span></li>
     </ul>
